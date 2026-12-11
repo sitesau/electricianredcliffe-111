@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1180,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-111",
+  "project": "residential-electrician-redcliffe-glossary-325992389ee93b04fb73",
+  "parent_t1_ref": "electricianredcliffe-155",
+  "node_role": "feeder",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "residential electrician redcliffe glossary",
+  "intended_url": "https://sitesau.github.io/electricianredcliffe-111/",
+  "tier": "T2",
+  "writeback_nonce": "ad916c6ea862f120",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/residential-electrician-redcliffe-planning-guide-51422241bc735b/",
+      "anchor": "residential electrician redcliffe planning guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
